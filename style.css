@@ -1,0 +1,132 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root{
+    --background-color: rgb(189 93 56);
+    --color1:#E6CFA9;
+    --color2: white;
+}
+.title{
+    text-align: center;
+    margin-bottom:"Rye";
+    font-family:  60px;
+    font-weight: 400;
+    font-style: normal;
+}
+.title h1{
+    font-size: 2em;
+
+}
+.title p{
+
+    font-size: 1.2em;
+    margin-top: 10px;
+}
+.title .social-icons i{
+    margin-top: 20px;
+    text-decoration: none;
+    color: black;
+    font-size: 1.5em;
+    margin-left: 10px;
+}
+.title .social-icons i:hover{
+
+    color: rgb(119, 124, 124);
+}
+.wrapper {
+    display: flex;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 260px;
+    height: 100vh;
+    background-color: var(--background-color);
+    color: var(--color2);
+    text-align: center;
+    padding: 30px 20px;
+    position: fixed;
+    font-family: "Rye";
+}
+
+.sidebar img {
+    width: 130px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+}
+
+.sidebar h2 {
+    margin-bottom: 5px;
+}
+
+.sidebar .title {
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.sidebar nav a {
+    display: block;
+    color: var(--color2);
+    text-decoration: none;
+    margin: 12px 0;
+    font-weight: bold;
+}
+
+.sidebar nav a:hover {
+    text-decoration: underline;
+    color: black;
+}
+
+/* Main Content */
+.content {
+    margin-left: 260px;
+    padding: 40px;
+}
+.About p{
+    font-size: 1.1em;
+}
+
+section {
+    margin-bottom: 60px;
+}
+
+section h1 {
+    color: var(--black);
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.box {
+    background: var(--color2);
+    padding: 20px;
+    border-left: 5px solid var(--background-color);
+    margin-top: 10px;
+}
+
+.interests p{
+    padding-top: 10px;
+}
+
+.box span {
+    font-size: 13px;
+    color: gray;
+}
+
+.skills {
+    list-style: none;
+}
+
+.skill li {
+    display: inline-block;
+    background: var(--color1);
+    color: var(--color2);
+    padding: 8px 15px;
+    margin: 5px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+.skill li:hover{
+    color: black;
+}
